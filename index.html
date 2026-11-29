@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>🩷🧡🩵🖤🤍</title>
+<style>
+:root{--bg:#14121a;--surface:#1e1b27;--line:#33303f;--text:#f2f0f7;--muted:#a29eb3;--accent:#c9b6ff;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f4fa;--surface:#fff;--line:#ddd8e8;--text:#1c1928;--muted:#6b6680;--accent:#6b4bd6;color-scheme:light}}
+:root[data-theme="dark"]{--bg:#14121a;--surface:#1e1b27;--line:#33303f;--text:#f2f0f7;--muted:#a29eb3;--accent:#c9b6ff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 "Pretendard","Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+header,main{max-width:1100px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}
+h1{margin:0;font-size:clamp(28px,5vw,44px);letter-spacing:-.03em;font-weight:800}
+h2{font-size:18px;margin:0}
+.sub{color:var(--muted);margin:6px 0 0;max-width:62ch;font-size:14px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:16px 0 8px;scrollbar-width:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;cursor:pointer;display:flex;align-items:center;gap:7px}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--c,var(--muted))}
+.chip[aria-pressed="true"]{background:var(--c,var(--accent));border-color:var(--c,var(--accent));color:#111;font-weight:700}
+.chip[aria-pressed="true"] i{background:#111}
+.chip:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.grp{margin:18px 0;border:1px solid var(--line);border-left:6px solid var(--c);border-radius:12px;background:var(--surface);overflow:hidden}
+.grp>h2{padding:14px 16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.grp>h2 span{font-size:13px;color:var(--muted);font-weight:400}
+.song{display:grid;grid-template-columns:54px 1fr auto;gap:10px;align-items:center;padding:11px 16px;border-top:1px solid var(--line)}
+.yr{color:var(--muted);font-size:13px}
+.nm{font-weight:700}
+.nm small{display:block;color:var(--muted);font-weight:400;font-size:12px}
+.acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.acts a,.acts button{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:5px 10px;font-size:13px;text-decoration:none;color:var(--text);cursor:pointer}
+.acts a:hover,.acts button:hover{border-color:var(--c)}
+.acts .mine{border-color:var(--c)}
+@media(max-width:640px){.song{grid-template-columns:1fr}.acts{justify-content:flex-start}}
+.mylist{margin-top:28px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:12px}
+.vcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;text-align:left;padding:0}
+.vth{aspect-ratio:16/9;display:grid;place-items:center;font-weight:800;font-size:22px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+.vi{padding:10px 12px}.vi b{display:block;font-size:14px}.vi span{color:var(--muted);font-size:12px}
+.empty{color:var(--muted);padding:20px 0}
+.add{margin:34px 0 60px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px}
+.add input,.add select{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 12px;width:100%}
+.btn{background:var(--accent);color:#111;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer}
+footer{max-width:1100px;margin:0 auto;padding:20px 20px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}footer p{margin:4px 0}
+dialog{border:0;border-radius:14px;background:var(--surface);color:var(--text);padding:0;width:min(900px,94vw)}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+.player{aspect-ratio:16/9;background:#000;display:grid;place-items:center}
+.player iframe{width:100%;height:100%;border:0}
+.dinfo{padding:14px 18px;display:flex;justify-content:space-between;gap:12px}
+.x{background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer;height:34px}
+</style>
+</head>
+<body>
+<header>
+  <h1>🩷🧡🩵🖤🤍</h1>
+  <p class="sub">선우형 도훈이형 지한이형 현지를 위한 헌정 사이트</p>
+  <p class="sub">마음에 드는 무대 영상 링크를 아래에서 추가해줘! 추가한 영상은 내 기기에만 저장돼</p>
+  <p class="sub">형들 사랑하고 고현지는 바랑해</p>
+  <div class="chips" id="groups" role="group" aria-label="그룹 선택"></div>
+</header>
+<main>
+  <div id="titles"></div>
+
+  <section class="mylist">
+    <h2 id="mineTitle">내가 모은 영상</h2>
+    <div class="vgrid" id="vgrid"></div>
+  </section>
+
+  <section class="add">
+    <h2>영상 추가하기</h2>
+    <div class="sub">유튜브 링크를 붙여 넣고 곡을 고르면 해당 곡의 ‘내가 모은 영상’에 저장됩니다. <span id="saveNote">이 브라우저에만 보관됩니다.</span></div>
+    <div class="f">
+      <input id="aUrl" placeholder="유튜브 링크" aria-label="유튜브 링크">
+      <select id="aGroup" aria-label="그룹"></select>
+      <select id="aSong" aria-label="곡"></select>
+      <select id="aType" aria-label="유형"><option>음악방송</option><option>직캠</option><option>페스티벌</option><option>퍼포먼스</option><option>연습실</option></select>
+      <input id="aTitle" placeholder="메모 (예: 뮤직뱅크 풀캠)" aria-label="메모">
+      <button class="btn" id="aBtn">영상 추가</button>
+    </div>
+    <div class="sub" id="aMsg" role="status"></div>
+  </section>
+</main>
+<footer><p>비공식 팬 사이트입니다. 각 그룹 및 소속사와 관련이 없습니다.</p><p>영상의 저작권은 원 게시자와 각 소속사에 있으며, 이 사이트는 영상을 저장하지 않고 유튜브 링크와 공식 임베드로만 연결합니다.</p></footer>
+
+<dialog id="dlg" aria-label="영상 재생">
+  <div class="player" id="player"></div>
+  <div class="dinfo"><div><b id="dTitle"></b><div class="sub" id="dMeta"></div></div><span><button class="x" id="dDel" hidden>삭제</button> <button class="x" id="dClose">닫기</button></span></div>
+</dialog>
+
+<script>
+const G={
+ "NCT WISH":{c:"#ffd23f",s:[["WISH","2024"],["Songbird","2024"],["Steady","2024"],["Poppop","2025"],["I SPY","2026"]]},
+ "TWS":{c:"#7fd6ff",s:[["plot twist","2024","첫 만남은 계획대로 되지 않아"],["If I'm S, Can You Be My N?","2024"],["Last Festival","2024"],["Countdown","2025"],["Overdrive","2025"],["You, You","2026","Follow You"],["Call My Name","2026"]]},
+ "RIIZE":{c:"#ffb36b",s:[["Get A Guitar","2023"],["Love 119","2024"],["Impossible","2024"],["Boom Boom Bass","2024"],["Fly Up","2025"],["Bag Bad Back","2025"],["Do your dance","2026"]]},
+ "KISS OF LIFE":{c:"#ff6bb5",s:[["Shhh","2023","쉿"],["Bad News","2023"],["Midas Touch","2024"],["Sticky","2024"],["Get Loud","2025"],["Who is she","2026"],["Sweat","2026"]]},
+ "IVE":{c:"#6fe0cc",s:[["ELEVEN","2021"],["LOVE DIVE","2022"],["After LIKE","2022"],["I AM","2023"],["Kitsch","2023"],["Baddie","2023"],["HEYA","2024"],["Accendio","2024"],["Rebel Heart","2025"],["Attitude","2025"],["XOXZ","2025"],["BLACKHOLE","2026"],["BANG BANG","2026"],["Looks Can Kill","2026"]]},
+ "aespa":{c:"#c3b6ff",s:[["Black Mamba","2020"],["Next Level","2021"],["Savage","2021"],["Illusion","2022"],["Girls","2022"],["Spicy","2023"],["Drama","2023"],["Supernova","2024"],["Armageddon","2024"],["Whiplash","2024"],["LEMONADE","2026"],["KISS N TELL","2026","일본 미니앨범 타이틀"]]}
+};
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let vids=store.get("vids2",[]),col=null,curr=null;
+let sel="전체",songFilter=null;
+const yt=(g,s,kw)=>"https://www.youtube.com/results?search_query="+encodeURIComponent(`${g} ${s} ${kw}`);
+
+function renderChips(){
+  const el=$("#groups");el.innerHTML="";
+  ["전체",...Object.keys(G)].forEach(g=>{
+    const b=document.createElement("button");b.className="chip";b.setAttribute("aria-pressed",sel===g);
+    if(G[g])b.style.setProperty("--c",G[g].c);
+    b.innerHTML=(G[g]?"<i></i>":"")+g;
+    b.onclick=()=>{sel=g;songFilter=null;render()};el.append(b);
+  });
+}
+function renderTitles(){
+  const box=$("#titles");box.innerHTML="";
+  Object.keys(G).filter(g=>sel==="전체"||sel===g).forEach(g=>{
+    const d=document.createElement("section");d.className="grp";d.style.setProperty("--c",G[g].c);
+    d.innerHTML=`<h2>${g}<span>타이틀곡 ${G[g].s.length}곡</span></h2>`;
+    G[g].s.slice().reverse().forEach(([name,yr,alt])=>{
+      const n=vids.filter(v=>v.g===g&&v.song===name).length;
+      const r=document.createElement("div");r.className="song";
+      r.innerHTML=`<span class="yr">${yr}</span><span class="nm">${name}${alt?`<small>${alt}</small>`:""}</span>
+      <span class="acts">
+        <a target="_blank" rel="noopener" href="${yt(g,name,"음악방송 무대 stage")}">음악방송 무대</a>
+        <a target="_blank" rel="noopener" href="${yt(g,name,"직캠 fancam")}">직캠</a>
+        <a target="_blank" rel="noopener" href="${yt(g,name,"performance video")}">퍼포먼스</a>
+        <button class="${n?"mine":""}">내 영상 ${n}</button>
+      </span>`;
+      r.querySelector("button").onclick=()=>{songFilter={g,song:name};renderMine();$("#mineTitle").scrollIntoView({behavior:"smooth"})};
+      d.append(r);
+    });
+    box.append(d);
+  });
+}
+function renderMine(){
+  const list=vids.filter(v=>songFilter?(v.g===songFilter.g&&v.song===songFilter.song):(sel==="전체"||v.g===sel));
+  $("#mineTitle").textContent=songFilter?`내가 모은 영상 · ${songFilter.g} ${songFilter.song}`:"내가 모은 영상";
+  const el=$("#vgrid");el.innerHTML="";
+  if(songFilter){const b=document.createElement("button");b.className="chip";b.textContent="전체 곡 보기";b.onclick=()=>{songFilter=null;renderMine()};el.before(b);el.parentNode.querySelectorAll(".chip").forEach((x,i,a)=>{if(i<a.length-1)x.remove()})}
+  else el.parentNode.querySelectorAll(":scope>.chip").forEach(x=>x.remove());
+  if(!list.length){el.innerHTML='<div class="empty">아직 모은 영상이 없습니다. 곡의 무대 링크에서 마음에 드는 영상을 찾은 뒤, 아래에서 링크를 추가해 보세요.</div>';return}
+  list.forEach(v=>{
+    const c=document.createElement("button");c.className="vcard";
+    c.innerHTML=`<div class="vth" style="background:linear-gradient(135deg,${G[v.g].c},#3a2f66)">${v.song}</div><div class="vi"><b></b><span>${v.g} · ${v.type}</span></div>`;
+    c.querySelector("b").textContent=v.memo||v.song;
+    c.onclick=()=>play(v);el.append(c);
+  });
+}
+function play(v){
+  $("#dTitle").textContent=v.memo||v.song;$("#dMeta").textContent=`${v.g} · ${v.song} · ${v.type}`;
+  const p=$("#player");p.innerHTML="";
+  const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+v.yt+"?autoplay=1";
+  f.allow="autoplay; encrypted-media; picture-in-picture";f.allowFullscreen=true;f.title=v.song;p.append(f);
+  curr=v;const dl=$("#dDel");dl.hidden=!(col&&v.id);dl.textContent="삭제";dl.dataset.ok="";
+  $("#dlg").showModal();
+}
+$("#dDel").onclick=e=>{const b=e.target;if(!b.dataset.ok){b.dataset.ok="1";b.textContent="한 번 더 누르면 삭제";return}
+  col.doc(curr.id).delete().then(()=>$("#dlg").close()).catch(()=>{b.textContent="삭제 권한이 없습니다"})};
+$("#dClose").onclick=()=>$("#dlg").close();
+$("#dlg").onclose=()=>{$("#player").innerHTML=""};
+function fillSongs(){$("#aSong").innerHTML=G[$("#aGroup").value].s.map(s=>`<option>${s[0]}</option>`).join("")}
+$("#aGroup").innerHTML=Object.keys(G).map(g=>`<option>${g}</option>`).join("");
+$("#aGroup").onchange=fillSongs;fillSongs();
+$("#aBtn").onclick=()=>{
+  const m=$("#aUrl").value.match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/),msg=$("#aMsg");
+  if(!m){msg.textContent="유튜브 링크를 확인해 주세요. 예: https://youtu.be/영상ID";return}
+  const it={g:$("#aGroup").value,song:$("#aSong").value,type:$("#aType").value,memo:$("#aTitle").value.trim(),yt:m[1]};
+  const done=()=>{$("#aUrl").value="";$("#aTitle").value="";msg.textContent="추가했습니다."};
+  if(col){col.add({...it,at:Date.now()}).then(done).catch(e=>{msg.textContent="추가하지 못했습니다. 공유 설정에서 ‘Contributor’ 이상 권한이 필요합니다."});return}
+  vids.unshift(it);store.set("vids2",vids);done();render();
+};
+function render(){renderChips();renderTitles();renderMine()}
+render();
+(async()=>{try{
+  if(!(window.claude&&claude.use))return;
+  const db=await claude.use("db");if(!db)return;
+  const c=db.collection("videos");let t=setTimeout(()=>{$("#saveNote").textContent="공유 목록을 불러오는 중입니다. 오래 걸리면 연결을 확인해 주세요."},10000);
+  c.onSnapshot(s=>{clearTimeout(t);col=c;
+    vids=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(b.at||0)-(a.at||0));
+    $("#saveNote").textContent="초대받은 모든 사람이 함께 보는 공유 목록입니다.";render()},
+    e=>{clearTimeout(t);col=null;$("#saveNote").textContent="공유 목록에 연결하지 못해 이 브라우저에만 저장합니다."});
+}catch(e){}})();
+</script>
+</body>
+</html>
